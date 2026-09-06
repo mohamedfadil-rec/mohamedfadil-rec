@@ -1,5 +1,3 @@
-## Heyy! 👋
-
 # 💫 About Me:
 I’m currently working on AI/ML & Data Engineering projects<br>I’m looking to collaborate on Python, ML & Full-Stack projects<br>I’m looking for help with Advanced AI, Agentic AI & System Design<br>I’m currently learning Data Engineering, Spring Boot & AI/ML<br>Ask me about Python, Java, SQL, ML & Backend Development<br>Fun fact: I love playing video games and listening to music
 
